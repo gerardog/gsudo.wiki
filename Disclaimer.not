@@ -1,0 +1,11 @@
+When gsudo elevates on the current console (i.e. without -n/--new), it allows to drive an elevated, high integrity process, from a non elevated process/shell/console host. The non-elevated process can be hacked by a malicious process, also running as medium integrity, and use it to gain access to the elevated process: inyect keystrokes, read the elevated consoles, etc.
+
+If gsudo cache is active, it could also invoke gsudo to launch an elevated process, while being unnoticed (no uac-popup will appear).
+
+Whether this is can also be said of Unix/Linux sudo, under different scenarios/distros/X-Window environments, is irrelevant. 
+
+You are vulnerable only if you are already infected by a malicious process that targets `gsudo` as a way to elevate and gain more privileges.
+
+By using gsudo, you are accepting that risk. Always use a antivirus software.
+
+Join the [discussion](#20) about gsudo security.
