@@ -1,1 +1,3 @@
-Welcome to the gsudo wiki!
+Documentation is now at:
+
+https://gerardog.github.io/gsudo/
