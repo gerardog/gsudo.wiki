@@ -1,1 +1,0 @@
-This page has moved to https://gerardog.github.io/gsudo/sponsor
